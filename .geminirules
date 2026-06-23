@@ -1,0 +1,35 @@
+# Gemini / Antigravity AI Agent Rules for N4H Redesign
+
+This workspace is a strict, high-fidelity clone of the Nature for Health (N4H) website (nature4health.org). All AI agents (Antigravity, Gemini CLI, Cursor, etc.) must adhere to the following rules:
+
+1. **No Redesigns**:
+   - This is a clone, not a redesign project. Do not add custom widgets, stats badges, grids, sidebars, or cards that were not present on the original site pages.
+   - Maintain the simple, clean, structured flow of the original site layouts.
+
+2. **Core Copy & Text Integrity**:
+   - Do not alter, edit, or paraphrase the core website copy or headings. All text must match the original scraped content in the `scraped_pages/` folder exactly.
+   - Keep the tone, spelling (e.g., British English vs American English), and terminology of the original site intact.
+
+3. **Routing and Structure**:
+   - The route paths must correspond exactly to the URL structure of the live site:
+     - Home: `/`
+     - About: `/about`
+     - Governance: `/governance`
+     - Approach: `/approach`
+     - Expression of Interest: `/eoi`
+     - Phase 1: `/phase1`
+     - Phase 2: `/phase2`
+     - Media, News & Events: `/resources/news`
+     - Scoping Guide: `/resources/scoping-guide` (with redirect from `/scoping-guide`)
+     - Webinars: `/webinars`
+     - Contact Us: `/contact-us` (with redirect from `/contact`)
+     - Join Us: `/join-us`
+     - Blog: `/blog`
+     - Blog Post Details: `/blog/:slug`
+   - Navigation menus must have the exact labels and hierarchy of the live site folder submenus.
+
+4. **Style Guidelines**:
+   - Primary Font: 'Helvetica Neue', Helvetica, Arial, sans-serif
+   - Primary Color HSL: `hsl(143.04, 66.14%, 37.06%)`
+   - Dark Text Color HSL: `hsl(111.43, 11.11%, 12.35%)`
+   - Light Background Color HSL: `hsl(45, 11.76%, 86.67%)`

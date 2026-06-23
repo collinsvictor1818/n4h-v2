@@ -1,0 +1,88 @@
+
+
+:root {
+  /* ──────────────────────────────────────────
+     Color System (Extracted from nature4health.org)
+     Primary: hsl(143.04, 66.14%, 37.06%) = Emerald Green
+     Dark:    hsl(111.43, 11.11%, 12.35%) = Charcoal Green-Black
+     Light:   hsl(45,    11.76%, 86.67%) = Warm Beige
+  ────────────────────────────────────────── */
+  --accent-hsl: 143.04, 66.14%, 37.06%;
+  --dark-accent-hsl: 111.43, 11.11%, 12.35%;
+  --light-accent-hsl: 45, 11.76%, 86.67%;
+
+  --color-primary:        #2BB673;
+  --color-primary-dark:   #22965c;
+  --color-primary-hover:  #32c880;
+  --color-primary-light:  hsl(152, 50%, 95%);
+  --color-primary-glass:  rgba(43, 182, 115, 0.1);
+
+  --color-dark-accent:    hsl(111.43, 11.11%, 12.35%);
+  --color-light-accent:   hsl(45, 11.76%, 86.67%);
+
+  --color-white:          #ffffff;
+  --color-black:          #000000;
+  --color-grey-100:       #f8f9fa;
+  --color-grey-200:       #f1f3f5;
+  --color-grey-300:       #e9ecef;
+  --color-grey-400:       #ced4da;
+  --color-grey-500:       #adb5bd;
+  --color-grey-600:       #6c757d;
+  --color-grey-700:       #495057;
+  --color-grey-800:       #343a40;
+  --color-grey-900:       #212529;
+  
+  /* Semantic Aliases */
+  --color-bg:             var(--color-white);
+  --color-surface:        var(--color-grey-100);
+  --color-border:         rgba(0,0,0,0.09);
+  --color-border-strong:  rgba(0,0,0,0.18);
+  --color-text:           var(--color-grey-900);
+  --color-text-muted:     var(--color-grey-600);
+
+  /* Shadows */
+  --shadow-xs:  none;
+  --shadow-sm:  none;
+  --shadow-md:  none;
+  --shadow-lg:  none;
+  --shadow-green: none;
+
+  /* Typography */
+  --font-family: 'Manrope', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-size-xs:   0.75rem;
+  --font-size-sm:   0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg:   1.125rem;
+  --font-size-xl:   1.25rem;
+  --font-size-2xl:  1.5rem;
+  --font-size-3xl:  1.875rem;
+  --font-size-4xl:  2.25rem;
+  --font-size-5xl:  3rem;
+  --font-size-6xl:  3.75rem;
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.6;
+  --line-height-relaxed: 1.75;
+
+  /* Layout */
+  --max-width: 1200px;
+  --max-width-text: 720px;
+  --utility-bar-height: 36px;
+  --header-height: 72px;
+  --site-header-height: calc(var(--utility-bar-height) + var(--header-height));
+  --section-padding: 6rem;
+  --section-padding-sm: 4rem;
+
+  /* Border Radius */
+  --radius-xs: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast:   all 0.15s ease;
+  --transition-normal: all 0.25s ease;
+  --transition-slow:   all 0.4s ease;
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+}

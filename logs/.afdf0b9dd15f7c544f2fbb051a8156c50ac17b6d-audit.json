@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "/Users/user/Dev/n4h-redesign/logs/.afdf0b9dd15f7c544f2fbb051a8156c50ac17b6d-audit.json",
+    "files": [
+        {
+            "date": 1782168144620,
+            "name": "/Users/user/Dev/n4h-redesign/logs/mcp-puppeteer-2026-06-23.log",
+            "hash": "cfe1f4150ac872571338ec4e963ea24bbf2af7624322bdaebe9afccd09140340"
+        }
+    ],
+    "hashType": "sha256"
+}
